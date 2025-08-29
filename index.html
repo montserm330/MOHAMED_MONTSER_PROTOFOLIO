@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohamed Montser Ramadan | Portfolio</title>
+  <style>
+    /* ====== RESET ====== */
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      background: radial-gradient(circle at top left, #000000, #1a001f, #0d0013);
+      overflow-x: hidden;
+    }
+
+    /* ====== STARRY BACKGROUND ====== */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: transparent url('https://www.transparenttextures.com/patterns/stardust.png') repeat;
+      animation: twinkle 10s infinite;
+      z-index: -1;
+    }
+    @keyframes twinkle {
+      0%, 100% {opacity: 0.9;}
+      50% {opacity: 0.6;}
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease;
+    }
+    section.show {opacity: 1; transform: translateY(0);}
+
+    h1, h2, h3 {color: #b366ff;}
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(5px);
+      padding: 15px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover {color: #b366ff;}
+
+    /* HERO */
+    #home {
+      text-align: center;
+    }
+    #home h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    #home p {font-size: 1.2rem; color: #ccc;}
+
+    /* ABOUT */
+    #about p {
+      max-width: 800px;
+      line-height: 1.7;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .project {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      border-radius: 15px;
+      transition: transform 0.4s;
+    }
+    .project:hover {transform: translateY(-10px); background: rgba(255,255,255,0.1);}
+
+    /* SKILLS */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .skill-card {
+      background: linear-gradient(145deg, #2a003d, #12001f);
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(179,102,255,0.5);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .skill-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(179,102,255,0.9);
+    }
+
+    /* CONTACT */
+    #contact a {color: #b366ff; text-decoration: none;}
+  </style>
+</head>
+<body>
+  <nav>
+    <h2>Portfolio</h2>
+    <div>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home">
+    <h1>Mohamed Montser Ramadan</h1>
+    <p>Mechatronics Engineering Student | Robotics & Embedded Systems Enthusiast</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a Mechatronics Engineering student passionate about Embedded Systems, Robotics, and Mechanical Design. 
+      I enjoy building projects that integrate hardware and software to solve real-world problems. I have experience with Arduino, SolidWorks, and C++ programming, 
+      and participated in multiple competitions, including GDG Embedded Systems Bootcamp and IEEE Robotiva.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Smart Home</h3>
+        <p>Integrated system with gas detection, smart door lock, auto-lighting, and garage automation using Arduino.</p>
+      </div>
+      <div class="project">
+        <h3>Elevator Prototype</h3>
+        <p>3D designed in SolidWorks and built a working prototype with gears & shaft systems for smooth motion.</p>
+      </div>
+      <div class="project">
+        <h3>Line Following Robot</h3>
+        <p>2nd place at GDG Bootcamp. Arduino-based car using IR sensors for autonomous navigation.</p>
+      </div>
+      <div class="project">
+        <h3>Multi-Functional RC Car</h3>
+        <p>Bluetooth-controlled car with robotic arm and line-following mode.</p>
+      </div>
+      <div class="project">
+        <h3>IEEE Robotiva Competition</h3>
+        <p>Developed multifunctional robot car with obstacle avoidance and robotic arm using PlayStation controller.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill-card">Arduino</div>
+      <div class="skill-card">SolidWorks</div>
+      <div class="skill-card">C++</div>
+      <div class="skill-card">Embedded Systems</div>
+      <div class="skill-card">Robotics</div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📞 01212109912</p>
+    <p>✉️ <a href="mailto:montserm330@gmail.com">montserm330@gmail.com</a></p>
+    <p>🔗 <a href="https://www.linkedin.com/in/mohamed-montser/">LinkedIn Profile</a></p>
+  </section>
+
+  <script>
+    // Fade-in animation on scroll
+    const sections = document.querySelectorAll('section');
+    window.addEventListener('scroll', () => {
+      const trigger = window.innerHeight * 0.85;
+      sections.forEach(sec => {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top < trigger) sec.classList.add('show');
+      });
+    });
+  </script>
+</body>
+</html>
